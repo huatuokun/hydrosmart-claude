@@ -1,0 +1,6 @@
+- [HydroSmart页面审查](hydrosmart_page_audit.md) — 2026-06-16全面审查：41页面中16个有数据、4个占位、21个空壳
+- [工作计划验收标准](hydrosmart_work_plan_standards.md) — 8项功能标准、菜单闭环5问、当前完成度约25-30%
+- [工作流v2.2升级](agent_workflow_hydrosmart_v2.md) — v2.2：9项优化（L2清单+DoR+并行部分失败+问题停车场+卡住升级+代码审查+自适应+度量+知识索引）
+- [严格工作流要求](strict_hydrosmart_workflow.md) — v1.0的11步顺序要求（已被v2.0吸收，保留供参考）
+- [工作流违规反馈](workflow_violations_feedback.md) — 2026-06-24总结的20项优化：走skills流程、先理解再动手、API契约先行、每步验证、分批确认、完成定义明确
+- [Vue2下划线前缀陷阱](vue2_underscore_prefix.md) — data()中`_`前缀属性不被Vue 2代理导致undefined，已修复Dashboard/Home/LoginLog三文件
